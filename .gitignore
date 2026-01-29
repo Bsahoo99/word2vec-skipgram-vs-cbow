@@ -1,0 +1,33 @@
+# Word embeddings (large files - regenerate with train_embeddings.py)
+*_embeddings.txt
+
+# macOS
+.DS_Store
+
+# Virtual environment
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+.venv
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Distribution
+dist/
+build/
+*.egg-info/
